@@ -2,7 +2,7 @@
 <CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
     <deploymentStatus>Deployed</deploymentStatus>
     <label>AMC Contract</label>
-    <nameField><label>Contract Number</label><type>AutoNumber</type><displayFormat>AMC-{00000}</displayFormat></nameField>
+    <nameField><displayFormat>AMC-{00000}</displayFormat><label>Contract Number</label><type>AutoNumber</type></nameField>
     <pluralLabel>AMC Contracts</pluralLabel>
     <sharingModel>ReadWrite</sharingModel>
 </CustomObject>
