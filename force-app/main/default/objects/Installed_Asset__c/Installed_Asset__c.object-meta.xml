@@ -2,7 +2,7 @@
 <CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
     <deploymentStatus>Deployed</deploymentStatus>
     <label>Installed Asset</label>
-    <nameField><label>Asset Number</label><type>AutoNumber</type><displayFormat>AST-{00000}</displayFormat></nameField>
+    <nameField><displayFormat>AST-{00000}</displayFormat><label>Asset Number</label><type>AutoNumber</type></nameField>
     <pluralLabel>Installed Assets</pluralLabel>
     <sharingModel>ReadWrite</sharingModel>
 </CustomObject>
