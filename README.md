@@ -32,7 +32,7 @@ A Salesforce-native platform for businesses that maintain solar, HVAC, water-pur
 3. Run sf project deploy start --source-dir force-app after metadata is added.
 4. Run Apex tests before promoting changes.
 
-See [Architecture](docs/architecture.md) and [Data Model](docs/data-model.md) for the design baseline.
+See [Architecture](docs/architecture.md), [Data Model](docs/data-model.md), and the [Project Presentation](docs/FieldOps_AMC_Manager_Presentation.md) for the solution overview.
 
 ## Delivery principles
 - Keep each business capability modular.
